@@ -87,9 +87,3 @@ If you prepare this repository for GitHub, review `git status` before every push
 - `docs/` contains supporting documentation and generated plots
 - `legacy/` contains older scripts and notes kept only for local reference
 
-## Future Improvements
-
-- Add a proper `pyproject.toml` package layout
-- Add unit tests for feature preparation and model input validation
-- Split training code from model definition more cleanly
-- Add CI for linting and tests
