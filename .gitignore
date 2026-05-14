@@ -1,0 +1,35 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.coverage
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Streamlit / local secrets
+.streamlit/secrets.toml
+
+# Local private artifacts
+local_artifacts/
+!local_artifacts/
+local_artifacts/*
+!local_artifacts/README.md
+*.npy
+*.npz
+*.db
+*.pth
+
+# Generated retrieval artifacts
+corpus/raw/
+corpus/index/*.json
+corpus/index/*.npy
+
+# Notebook checkpoints
+.ipynb_checkpoints/

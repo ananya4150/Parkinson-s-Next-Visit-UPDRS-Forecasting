@@ -1,0 +1,12 @@
+beautifulsoup4
+matplotlib
+numpy
+pandas
+requests
+scikit-learn
+sentence-transformers
+streamlit
+torch
+transformers
+
+pytest
